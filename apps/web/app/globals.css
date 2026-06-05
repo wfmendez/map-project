@@ -1,0 +1,17 @@
+*, *::before, *::after { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  background: #0A0A0A; color: #FAFAF8;
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  overflow-x: hidden;
+}
+button, input, select, textarea { font-family: inherit; }
+input:focus, textarea:focus, select:focus { outline: 2px solid #CBFF47; outline-offset: -2px; }
+
+@keyframes spin    { to { transform: rotate(360deg); } }
+@keyframes fadeIn  { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slideUp { from { transform: translateY(100%); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+/* Hide scrollbars on horizontal chip strips */
+.cm-chips::-webkit-scrollbar { display: none; }
+.cm-chips { scrollbar-width: none; -ms-overflow-style: none; }
